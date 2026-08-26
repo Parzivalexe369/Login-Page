@@ -1,0 +1,11 @@
+node_modules
+dist
+.vite
+.env.local
+.env.*.local
+
+# Nested clone of this same repo — must not be committed as a submodule
+Login-Page/
+
+.DS_Store
+*.log

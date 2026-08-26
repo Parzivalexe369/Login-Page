@@ -6,6 +6,13 @@
       "runtimeExecutable": "C:/Program Files/nodejs/node.exe",
       "runtimeArgs": ["node_modules/vite/bin/vite.js", "--port", "5174"],
       "port": 5174
+    },
+    {
+      "name": "dist-preview",
+      "runtimeExecutable": "C:/Program Files/nodejs/node.exe",
+      "runtimeArgs": ["node_modules/vite/bin/vite.js", "preview", "--port", "4175"],
+      "port": 4175,
+      "url": "http://localhost:4175"
     }
   ]
 }
